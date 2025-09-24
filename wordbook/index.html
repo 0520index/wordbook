@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>単語帳アプリ</title>
+  <link rel="stylesheet" href="css/main.css">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <h1>単語帳</h1>
+  <div id="form">
+    <input type="text" id="word" placeholder="単語">
+    <input type="text" id="meaning" placeholder="意味">
+    <button id="addBtn">登録</button>
+  </div>
+  <p id="total">全0件</p>
+  <table id="table">
+    <thead>
+      <tr>
+        <th>単語</th>
+        <th>意味</th>
+        <th>操作</th>
+      </tr>
+    </thead>
+    <tbody id="tbody">
+      <!-- JavaScriptで動的に行を追加 -->
+    </tbody>
+  </table>
+
+  <!-- 編集用ダイアログ -->
+  <dialog id="editDialog">
+    <form method="dialog">
+      <h2>編集</h2>
+      <label>
+        単語:
+        <input type="text" id="editWord">
+      </label>
+      <label>
+        意味:
+        <input type="text" id="editMeaning">
+      </label>
+      <div class="dialog-buttons">
+        <button id="saveEditBtn">保存</button>
+        <button value="cancel">キャンセル</button>
+      </div>
+    </form>
+  </dialog>
+
+</body>
+
+</html>
